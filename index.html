@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Физические постоянные</title>
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #141d33;
+      --text: #f2f5fc;
+      --muted: #a6b1c8;
+      --blue: #82b4ff;
+      --yellow: #ffd166;
+      --border: rgba(255, 255, 255, .1);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 50% 0, #24365c 0, transparent 45%),
+        var(--bg);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 90px 0 48px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--yellow);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 14px 0;
+      font-size: clamp(2.8rem, 8vw, 5.6rem);
+      line-height: 1;
+      letter-spacing: -.07em;
+    }
+
+    header p {
+      max-width: 620px;
+      margin: 18px auto 0;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    main { padding-bottom: 80px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      position: relative;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      color: var(--text);
+      background: linear-gradient(145deg, #192541, var(--panel));
+      text-decoration: none;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+    .card::after {
+      position: absolute;
+      right: -30px;
+      bottom: -70px;
+      width: 160px;
+      height: 160px;
+      border: 1px solid rgba(130, 180, 255, .18);
+      border-radius: 50%;
+      box-shadow: 0 0 0 24px rgba(130, 180, 255, .035);
+      content: "";
+      pointer-events: none;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-5px);
+      border-color: var(--blue);
+      outline: none;
+    }
+
+    .number {
+      color: var(--blue);
+      font-size: .85rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+    }
+
+    .symbol {
+      color: var(--yellow);
+      font-size: 2.4rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .card h2 {
+      margin: 20px 0 4px;
+      font-size: 1.25rem;
+    }
+
+    .open-label {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    footer {
+      padding: 24px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      header { padding-top: 66px; }
+    }
+
+    @media (max-width: 520px) {
+      .grid { grid-template-columns: 1fr; }
+      .card { min-height: 180px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="container">
+    <div class="eyebrow">Интерактивная физика</div>
+    <h1>Физические<br>постоянные</h1>
+    <p>Выберите тему, чтобы перейти к интерактивному плакату.</p>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <a class="card" href="poster1.html">
+        <span class="number">ТЕМА 01</span>
+        <div>
+          <div class="symbol">c</div>
+          <h2>Скорость света</h2>
+          <div class="open-label">Открыть плакат ↗</div>
+        </div>
+      </a>
+
+      <a class="card" href="poster2.html">
+        <span class="number">ТЕМА 02</span>
+        <div>
+          <div class="symbol">N<sub>A</sub></div>
+          <h2>Число Авогадро</h2>
+          <div class="open-label">Открыть плакат ↗</div>
+        </div>
+      </a>
+
+      <a class="card" href="poster3.html">
+        <span class="number">ТЕМА 03</span>
+        <div>
+          <div class="symbol">h</div>
+          <h2>Постоянная Планка</h2>
+          <div class="open-label">Открыть плакат ↗</div>
+        </div>
+      </a>
+
+      <a class="card" href="poster4.html">
+        <span class="number">ТЕМА 04</span>
+        <div>
+          <div class="symbol">e</div>
+          <h2>Элементарный заряд</h2>
+          <div class="open-label">Открыть плакат ↗</div>
+        </div>
+      </a>
+
+      <a class="card" href="poster5.html">
+        <span class="number">ТЕМА 05</span>
+        <div>
+          <div class="symbol">k</div>
+          <h2>Постоянная Больцмана</h2>
+          <div class="open-label">Открыть плакат ↗</div>
+        </div>
+      </a>
+
+      <a class="card" href="poster6.html">
+        <span class="number">ТЕМА 06</span>
+        <div>
+          <div class="symbol">G</div>
+          <h2>Гравитационная постоянная</h2>
+          <div class="open-label">Открыть плакат ↗</div>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">Физические постоянные · Учебный проект</div>
+  </footer>
+</body>
+</html>
