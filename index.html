@@ -165,6 +165,20 @@
 
 .floating-qr:hover {
     transform: scale(1.15); /* Увеличивается на 15% при наведении */
+}.floating-qr {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: transform 0.3s ease; /* Вот она, плавная анимация */
+}
+
+.floating-qr:hover {
+    transform: scale(1.15); /* Увеличивается на 15% при наведении */
 }
   </style>
 </head>
